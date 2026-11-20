@@ -1,93 +1,82 @@
-<h3 align="left">Hello there, I'm Ikbal</h3>
 <div align="center">
-  <img src="https://media-exp1.licdn.com/dms/image/C4D16AQHN3UZ7ggFPCQ/profile-displaybackgroundimage-shrink_350_1400/0/1654612921528?e=1671062400&v=beta&t=smBvvvN4NbNnhvv6wUcpyj5Gre6-uRb3VCIEDE_7Tjw"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=180&section=header&text=Hi%20there,%20I'm%20Ikbal%20👋&fontSize=38&fontAlignY=36" width="100%" alt="Header Banner" />
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2563EB&center=true&vCenter=true&width=460&lines=Software+Engineer;Frontend+%26+Full-Stack+Developer;Building+AI-Powered+Web+Apps;Pixel-Perfect+UI%2FUX+Enthusiast" alt="Typing SVG" />
+  </a>
+
+  <p align="center">
+    <a href="https://tawakalmit.my.id" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Badge"/>
+    </a>
+    <a href="https://www.linkedin.com/in/mikbaltawakal29/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+    </a>
+    <img src="https://komarev.com/ghpvc/?username=tawakalmit&style=for-the-badge&color=blue&label=PROFILE+VIEWS" alt="Profile Views"/>
+  </p>
+</div>
+
+---
+
+### 👨‍💻 About Me
+
+- 💻 **Software Engineer** passionate about building modern, purposeful, and AI-powered web applications.
+- 🌐 Focused on **Frontend & Full-Stack Development** with modern technologies (Next.js, React, TypeScript, Laravel).
+- 🎨 Enthusiastic about **UI/UX slicing** — transforming designs from Figma into clean, responsive, and pixel-perfect code.
+- 🚀 Driven by curiosity and continuous learning: building, iterating, and solving real-world problems.
+- 📍 Based in **Cianjur, Indonesia**.
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,php,laravel,nodejs,mysql,postman,figma,ps,git,github,vercel" alt="Tech Stack" />
+  </a>
+</div>
+
+<br>
+
+<details>
+  <summary><b>🔍 Detailed Breakdown</b></summary>
   <br>
-  <div>
-    <a href="https://www.linkedin.com/in/mikbaltawakal29/">
-      <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-    </a>
-    <a href="https://tawakalmit.vercel.app">
-      <img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Spotify Badge"/>
-    </a>
-  </div>
-  <img src="https://komarev.com/ghpvc/?username=tawakalmit&style=flat-square&color=blue" alt=""/>
-</div>
-  
----
 
-<h3 align="left">:man_technologist: About Me :</h3>
-<div align="left">
-  <ul>
-    <li>Currently working as Frontend Developer</li>
-    <li>Recently learning Laravel to build my full stack web</li>
-    <li>Love to slicing design to code using Vanilla CSS or Tailwind CSS</li>
-    <li>Work for passion, I do what I love</li>
-    <li>Stay inspired : Read, follow, learn, design and develop.</li>
-    <li>Failure is good. Learn out from it.</li>
-    <li>Whatever happens, happens for a reason</li>
-  </ul>
-</div>
+  | Category | Technologies |
+  | :--- | :--- |
+  | **Frontend** | HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Next.js, Tailwind CSS |
+  | **Backend & Database** | PHP, Laravel, Node.js, MySQL, RESTful APIs |
+  | **Design & Prototyping** | Figma, Adobe Photoshop |
+  | **Dev Tools & Deployment** | Git, GitHub, Postman, Vercel |
+
+</details>
 
 ---
 
-<h3 align="left">:hammer_and_wrench: Languages and Tools:</h3>
-<div align="center"> 
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-  </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  </a>
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> 
-  </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-  </a>
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> 
-  </a> 
-  <a href="https://laravel.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> 
-  </a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> 
-  </a>   
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> 
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968520.png" alt="photoshop" width="40" height="40"/> 
-  </a>
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968472.png" alt="photoshop" width="40" height="40"/> 
-  </a>
-  <a href="https://www.figma.com/en" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968705.png" alt="photoshop" width="40" height="40"/> 
-  </a>
-</div>
+### 📊 GitHub Analytics
 
----
-
-<h3 align="left">:gear: GitHub Analytics:</h3>
 <div align="center">
   <a href="https://github.com/tawakalmit">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=tawakalmit&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=tawakalmit&layout=compact&langs_count=8&theme=algolia"/>
+    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=tawakalmit&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" alt="Ikbal's GitHub Stats" />
+    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tawakalmit&layout=compact&langs_count=8&theme=algolia" alt="Top Languages" />
+  </a>
+  <br><br>
+  <a href="https://github.com/tawakalmit">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=tawakalmit&theme=algolia" alt="GitHub Streak" />
   </a>
 </div>
 
 ---
 
-<div>
-  <p>I always happy to hear from you! If you have any general enquiries / work or just wish to say "Hi", don't hesitate to contact me.</p>
-  <a href="https://www.linkedin.com/in/mikbaltawakal29/">
-      <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-    </a>
-</div>
+### 📬 Let's Connect!
+
+I'm always open to discussing new opportunities, creative project collaborations, or just having a chat about tech. Feel free to reach out!
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/mikbaltawakal29/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+  </a>
+  <a href="https://tawakalmit.my.id" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Badge"/>
+  </a>
+</p>
